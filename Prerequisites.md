@@ -1,3 +1,4 @@
+Required Software 
 1. Visual Studio 2017 
 2. .NET Core SDK 2.1.x
 3. Entity Framework Core 2.1
